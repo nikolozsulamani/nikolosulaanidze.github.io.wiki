@@ -19,3 +19,9 @@
 
 </body> 
 </html> 
+
+colori da inserire:
+-Marrone per simboleggiare la terra e la presenza degli animali
+-Giallo chiaro per evocare il sole e la gioia di visitare uno zoo
+-Blu per rappresentare il cielo e l'apertura verso il mondo degli animali
+-Arancione per richiamare l'energia e la vivacità degli animali presenti nello zoo
